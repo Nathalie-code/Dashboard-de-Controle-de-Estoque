@@ -24,5 +24,5 @@ Para utilizar o projeto, baixe o arquivo `controledeestoque.pbix` e abra-o utili
 
 
 ## 📸 Visualização
-![Demonstração do Painel](ControleDeEstoque/controledeestoque.pbix)
+![Demonstração do Painel](ControleDeEstoque/dashboardestoque.png)
 
